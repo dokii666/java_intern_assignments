@@ -40,7 +40,7 @@ public class Library {
     public void registerMember(Member newMember) throws IllegalArgumentException{
         for(Member member : members){
             if(member.getId() == newMember.getId()){
-                throw new IllegalArgumentException();
+                throw new IllegalArgumentException("That is illegal!");
             }
             
         }
@@ -52,7 +52,7 @@ public class Library {
             return member;
         }
     }
-        throw new NotFoundException();
+        throw new NotFoundException("Unfortunately , we cannot find the thing that you are looking for!");
     }
 }
      
